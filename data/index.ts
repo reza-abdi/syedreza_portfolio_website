@@ -87,7 +87,7 @@ export const projects = [
     des: "Syed Reza's official website :D",
     img: "/projects/portfolio.png",
     iconLists: ["/tech/next.svg", "/tech/tail.svg", "/tech/ts.svg"],
-    link: "https://github.com/reza-abdi/syedreza_portfolio_website",
+    link: "https://syedreza.vercel.app",
   },
   {
     id: 2,
