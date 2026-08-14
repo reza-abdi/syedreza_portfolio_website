@@ -1,3 +1,6 @@
+import { redirect } from "next/navigation";
+
+/*
 import Footer from "@/components/Footer";
 import React from "react";
 import { Projects } from "./Projects";
@@ -15,4 +18,10 @@ export default function Home() {
       </div>
     </main>
   );
+}
+*/
+
+// Temporarily disable the projects archive while keeping its implementation above.
+export default function ProjectsPage() {
+  redirect("/#projects");
 }

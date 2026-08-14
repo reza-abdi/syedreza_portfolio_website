@@ -12,7 +12,7 @@ export const heroRoles: string[] = [
 
 export const navItems = [
   { name: "About", link: "/about" },
-  { name: "Projects", link: "/projects" },
+  { name: "Projects", link: "/#projects" },
   { name: "Education", link: "/#education" },
   { name: "Skills", link: "/#skills" },
 ];

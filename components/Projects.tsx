@@ -166,7 +166,7 @@ const Projects = () => {
           ))}
         </div>
 
-        {/* Epic Typographic "View All" Link */}
+        {/* Temporarily hidden while the full projects archive is disabled.
         <div className="mt-24 md:mt-32 border-t border-neutral-800/60 pt-10 flex justify-center">
           <a 
             href="/projects" 
@@ -187,6 +187,7 @@ const Projects = () => {
             </div>
           </a>
         </div>
+        */}
 
       </div>
     </section>
